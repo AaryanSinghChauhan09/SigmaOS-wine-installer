@@ -111,6 +111,51 @@ mod tests {
         assert_eq!(Plan::new().run(|_| Ok(())), Err(PlanError::EmptyPlan));
     }
 
+
+    #[test]
+    fn test_plan_validate_nonempty_ok() {
+        // Arrange
+        let mut p = Plan::new();
+        p.add_step("fetch").unwrap();
+        // Act / Assert
+        assert!(p.validate().is_ok());
+    }
+
+    #[test]
+    fn test_run_collects_completed_steps_in_order() {
+        // Arrange
+        let mut p = Plan::new();
+        p.add_step("one").unwrap();
+        p.add_step("two").unwrap();
+        // Act
+        let done = p.run(|_| Ok(())).unwrap();
+        // Assert
+        assert_eq!(done, vec!["one".to_string(), "two".to_string()]);
+    }
+
+    #[test]
+    fn test_step_failure_error_contains_step_name() {
+        // Arrange
+        let mut p = Plan::new();
+        p.add_step("bad").unwrap();
+        // Act
+        let err = p.run(|_| Err("nope".into())).unwrap_err();
+        // Assert
+        assert!(err.to_string().contains("bad"));
+    }
+
+    #[test]
+    fn test_plan_len_and_is_empty_tracking() {
+        // Arrange
+        let mut p = Plan::new();
+        // Act & Assert
+        assert!(p.is_empty());
+        assert_eq!(p.len(), 0);
+        p.add_step("s").unwrap();
+        assert_eq!(p.len(), 1);
+        assert!(!p.is_empty());
+    }
+
 }
 
 /// Backwards-compatible component handle (kept for existing callers/tests).
