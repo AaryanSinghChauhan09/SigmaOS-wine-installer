@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-wine-installer — SigmaOS wine-installer component inspired by Linux Mint / Omarchy / Arch Linux.
+//! SigmaOS-wine-installer — SigmaOS wine-installer component inspired by Linux Mint / SigmaOS / Arch Linux.
 //!
 //! Ordered execution plan: validated steps executed fail-fast, first error aborts.
 //! Principles: single responsibility, fail-fast, defensive programming,
