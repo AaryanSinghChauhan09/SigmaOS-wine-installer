@@ -2,7 +2,7 @@
 name = "sigmaos_wine_installer"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
+license = "GPL-3.0-or-later"
 description = "SigmaOS wine-installer component inspired by Linux Mint / SigmaOS / Arch Linux."
 
 [lib]
