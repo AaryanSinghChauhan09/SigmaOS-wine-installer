@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-wine-installer — SigmaOS wine-installer component inspired by Linux Mint / SigmaOS / Arch Linux.
 //!
 //! Ordered execution plan: validated steps executed fail-fast, first error aborts.
