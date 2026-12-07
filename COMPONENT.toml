@@ -4,3 +4,9 @@ tier = 4
 description = "Wine prefix setup & Windows app installer"
 contracts = ['wine-installer', 'wineprefix-manager', 'winetricks-runner']
 upstream_inspirations = ['https://github.com/linuxmint/wine-installer']
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-wine"
+date = "2026-12-08"
+note = "Generated scaffold stub (Plan/AssetRegistry placeholder); working implementation already exists in SigmaOS-wine. Repo archived (reversible via unarchive)."
