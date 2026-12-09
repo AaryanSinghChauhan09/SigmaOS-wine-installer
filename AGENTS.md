@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-SigmaOS-wine-installer
+# AGENTS.md — SigmaOS-wine-installer
 
 Machine-readable rules for AI agents working in this repository.
 
