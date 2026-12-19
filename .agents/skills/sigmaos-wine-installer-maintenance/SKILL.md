@@ -1,6 +1,6 @@
 ---
 name: sigmaos-wine-installer-maintenance
-description: Maintain SigmaOS-wine-installer (system): Wine prefix setup & Windows app installer
+description: "Maintain SigmaOS-wine-installer (system): Wine prefix setup & Windows app installer"
 ---
 
 # SigmaOS-wine-installer Maintenance & Parity Skill
