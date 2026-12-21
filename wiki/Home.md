@@ -4,7 +4,7 @@ Wine prefix setup & Windows app installer
 
 ## Overview
 
-`SigmaOS-wine-installer` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-wine-installer` — Wine prefix setup & Windows app installer. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
